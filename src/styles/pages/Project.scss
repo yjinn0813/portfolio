@@ -114,17 +114,22 @@
   overflow: hidden;
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  max-width: 300px;
+  max-width: 320px;
+  height: auto;
 
   &:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
   }
+
+  @media (max-width: 768px) {
+    max-width: 300px;
+  }
 }
 
 .pj-preview-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 24px;
   justify-items: center;
 }
@@ -145,10 +150,17 @@
   &:hover {opacity: 0.5;}
 }
 
+.pj-preview-text {
+  height: 85%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
 .pj-preview-content {
   position: relative;
   z-index: 1;
-  padding: 16px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -193,6 +205,22 @@
     color: #fff;
   }
 }
+
+// 프리뷰 해시태그
+.pj-hashtags .hashtag {
+  display: inline-block;
+  margin: 4px 4px 0 0;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(root.$ivory, 0.9);
+  background-color: rgba(root.$gray, 0.75);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(root.$ivory, 0.2);
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
 
 /* 모달 화면 고정 */
 .pj-modal-overlay {
