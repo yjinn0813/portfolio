@@ -86,6 +86,7 @@
 .pj-link {
   padding: 8px 0;
   margin: 12px 0;
+  display: flex;
 }
 .openlink {
   margin: 0 8px;
@@ -96,7 +97,8 @@
   color: root.$gray;
   background-color: root.$ivory;
   cursor: pointer;
-  
+  display: inline-flex;
+
   &:hover {
     background-color: root.$pink;
     color: root.$ivory;

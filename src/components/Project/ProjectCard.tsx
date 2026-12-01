@@ -2,6 +2,8 @@
 
 import React from 'react';
 import { ProjectItem } from '../../types/projects';
+import GitHubIcon from '@mui/icons-material/GitHub';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 
 // swiper slide
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -31,6 +33,23 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onClose }) => {
         <br />
       </React.Fragment>
     ));
+  };
+
+  const renderLinkIcon = (label: string) => {
+    switch (label) {
+      case "README":
+        return <GitHubIcon 
+            sx={{ fontSize: 17, margin: '0 4px 0 0', }} 
+            aria-hidden="true" 
+          />;
+      case "Website":
+        return <OpenInNewIcon 
+            sx={{ fontSize: 17, margin: '0 4px 0 0', }} 
+            aria-hidden="true"
+          />;
+      default:
+        return null;
+    }
   };
 
   return (
@@ -125,7 +144,8 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onClose }) => {
                     window.open(link.url, '_blank')
                   }
                 >
-                  {link.label}
+                  {renderLinkIcon(link.label)}
+                  <span>{link.label}</span>
                 </button>
               ))}
             </div>
