@@ -5,6 +5,7 @@ export interface Project {
   name: string;
   stack: string[];
   details: string[];
+  isMain?: boolean; // 주요 프로젝트 여부
 }
 
 // 링크 타입

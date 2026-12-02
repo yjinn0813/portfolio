@@ -9,7 +9,7 @@
     "peroid": "2025.01 ~ 2026.02",
     "team": "2인 (FE 1, BE 1)",
     "descript": "소켓 기반 실시간 주문 동기화를 지원하는 식당용 QR 테이블오더 서비스입니다.\n로컬 환경에서의 기능 구현부터 개발 서버 테스트와 2회의 상용 배포까지, 서비스 개발 생애주기 전반에 걸쳐 프론트엔드 개발을 단독으로 담당했습니다. 실제 매장 환경에서 발생할 수 있는 다양한 사용자 행동 흐름과 예외 상황까지 고려하여 서비스의 신뢰도와 운영 안정성 확보에 기여했습니다.",
-    "skills": ["PHP", "JavaScript", "jQuery", "Socket.io", "CSS", "MariaDB", "Apache", "AWS EC2", "Redis", "Figma", "Slack", "Notion", "Google Sheets"],
+    "skills": ["PHP", "Socket.io", "JavaScript", "jQuery", "CSS", "MariaDB", "Apache", "AWS EC2", "Redis", "Figma", "Slack", "Notion", "Google Sheets"],
     "role": [
       "- 테이블오더 서비스 프론트엔드 단독 담당", 
       "- 신규 기능 기획부터 화면 설계, 개발, QA 및 서비스 배포까지 개발 생애주기 전 과정 수행",
@@ -68,7 +68,7 @@
     "peroid": "2024.04.26 ~ 05.16",
     "team": "6인 (FE)",
     "descript": "가족이 먹을 농작물을 주말농장에서 직접 재배하는 인구는 늘고 있지만, 관련 지식이 없으면 접근이 어렵다는 점에서 착안하여 기획 및 제작한 사이트입니다. 농작물의 성장에는 날씨가 중요하여 날씨&미세먼지 위젯을 담당했습니다. React 프로젝트와 fetch()로 데이터를 출력하는 과정을 처음 경험해보며, 컴포넌트를 기반으로 작업하는 방법을 알게 되었고, 프론트엔드 개발자도 백엔드 분야의 기본적인 지식은 알아야한다는 것을 느꼈습니다.",
-    "skills": ["React", "JavaScript", "Redux", "SASS", "Bootstrap", "npm", "Vercel", "Figma", "Slack", "Notion", "KakaoTalk"],
+    "skills": ["React", "JavaScript", "SASS", "Redux", "Bootstrap", "npm", "Vercel", "Figma", "Slack", "Notion", "KakaoTalk"],
     "role": ["담당 기능 개발, 프로젝트 일정 및 작업 상황 관리 등 역할 수행", "→ 담당 기능: 날씨 위젯, 미세먼지 위젯, Not Found 페이지"],
     "contribute": [
       "- 날씨 위젯: geolocation API로 사용자의 현재 위치를 확인하여 날씨 정보 출력",
@@ -135,7 +135,7 @@
     ],
     "links": [
       {
-        "label": "Website",
+        "label": "Work Logs",
         "url": "https://phase-turquoise-0a5.notion.site/a2ec713d6e0548af98b2ebeb279f4ccf?v=1c247dba2fb24996b6ef39e9b463c7fd&pvs=4"
       },
       {
@@ -147,7 +147,7 @@
   {
     "id": 6,
     "title": "Frontend - 'DevOrbit'",
-    "subtitle": "GitHub 사용자 활동 데이터 시각화 웹 애플리케이션",
+    "subtitle": "GitHub 활동 데이터 시각화 웹 애플리케이션",
     "tier": "primary",
     "type": "personal",
     "image": [
@@ -159,7 +159,7 @@
     "peroid": "2026.09 ~ 2026.11",
     "team": "1인",
     "descript": "GitHub 개발자 활동을 한눈에 확인할 수 있는 대시보드 서비스입니다.\nGitHub GraphQL API를 통해 Commit, Pull Request, Issue 등의 활동 데이터를 조회하고, 주요 지표를 산출하여 Chart.js 기반 차트로 시각화했습니다. 또한 개발 활동 데이터를 점수화하여 개발자 Tier를 산정하는 게임화 요소를 도입했습니다.",
-    "skills": ["React", "TypeScript", "Vite", "React Query", "Chart.js", "Tailwind CSS", "Shadcn/ui", "Express", "pnpm", "GitHub Actions", "Vercel"],
+    "skills": ["React", "TypeScript", "Chart.js", "React Query", "Shadcn/ui", "Tailwind CSS", "Vite", "Express", "pnpm", "GitHub Actions", "Vercel"],
     "contribute": [
       "- GitHub GraphQL API 연동을 통한 활동 데이터 가공 및 Chart.js 기반 시각화",
       "- 개발 활동 데이터 점수화 로직을 통한 개발자 Tier 산정 시스템 구현",
@@ -195,7 +195,7 @@
     "peroid": "\n1. 초기 MVP 개발: 2024.07.01 ~ 08.08\n2. FE 리팩토링: 2026.03.22 ~ 04.21\n3. BE 통합 및 데이터 계층 개선: 2026.04.23 ~ (in progress)",
     "team": "1인",
     "descript": "개인적인 취미에서 출발해 기획·제작한 리뷰 아카이빙 서비스입니다.\n초기 MVP 개발 이후 사용자 경험과 유지보수성 개선을 위한 프론트엔드 아키텍처 리팩토링을 진행했으며, 현재는 Supabase 기반 백엔드 통합을 진행하며 데이터 관리 구조를 확장하고 있습니다.",
-    "skills": ["React", "TypeScript", "React Query", "Zustand", "Supabase", "SASS", "MUI", "Swiper", "Vite", "ESLint", "GitHub Actions", "npm", "Vercel", "Figma"],
+    "skills": ["React", "TypeScript", "Supabase", "React Query", "Zustand", "SASS", "MUI", "Swiper", "Vite", "ESLint", "GitHub Actions", "npm", "Vercel", "Figma"],
     "contribute": [
       "- 영화진흥위원회(KOBIS) API 기반 영화 검색 및 개인 리뷰 CRUD 기능 구현",
       "- Vite·TypeScript 마이그레이션 및 Zustand 전환을 통한 프론트엔드 구조 개선",
@@ -229,7 +229,7 @@
     "peroid": "\n1. 초기 MVP 개발: 2025.06 ~ 2025.12\n2. 마이그레이션: 2026.02",
     "team": "1인",
     "descript": "React & TypeScript 개발 역량을 유지하고자 제작한 글로벌 날씨 정보 웹 애플리케이션입니다.\nOpenWeatherMap API와 Geolocation API를 활용하여 세계 주요 도시 검색 및 현재 위치 기반 날씨 조회 기능을 제공하며, 다양한 날씨 정보를 직관적으로 확인할 수 있도록 제작했습니다.",
-    "skills": ["React", "TypeScript", "React Query", "Axios", "Tailwind CSS", "Vite", "ESLint", "GitHub Actions", "npm", "Vercel"],
+    "skills": ["React", "TypeScript", "Tailwind CSS", "React Query", "Axios", "Vite", "ESLint", "GitHub Actions", "npm", "Vercel"],
     "contribute": [
       "- OpenWeatherMap API 및 Geolocation API를 활용한 주요 도시 검색·현재 위치 기반 날씨 조회 구현",
       "- React Query를 사용한 비동기 데이터 캐싱 및 로딩 상태 관리",
@@ -251,7 +251,7 @@
   {
     "id": 9,
     "title": "Frontend - Portfolio",
-    "subtitle": "프론트엔드 개발 경험을 소개하는 React 기반 개인 포트폴리오 사이트",
+    "subtitle": "개발 경험을 소개하는 개인 포트폴리오 사이트",
     "tier": "primary",
     "type": "personal",
     "image": ["portfolio1.png", "portfolio2.png", "portfolio3.png"],

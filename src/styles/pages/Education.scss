@@ -67,24 +67,36 @@
   line-height: 1.5;
   margin: 12px 0;
 }
+.workinfo { font-size:13px; font-weight:300; color:rgb(154, 154, 154); margin: 0 0 24px 2px;}
 .edu-info {
   line-height: 1.7;
-  padding-left: 20px;
+  padding-left: 16px;
   margin: 10px 0;
 
   .sub-list {
-    padding-left: 1.5rem;
+    padding-left: 22px;
     font-size: 15px;
   }
 
   li {font-weight:300}
 }
+.edu-info.exp-pj {padding:0;}
 .edu-info.exp-pj > li {margin:8px 0; list-style:none;}
-.edu-info.exp-pj > li p {cursor:pointer; margin-bottom:4px; font-weight:300}
+.edu-info.exp-pj > li p {cursor:pointer; margin-bottom:4px; font-weight:300; display: flex; align-items: center;}
 .edu-info.exp-pj > li p:hover {color: root.$pink; font-weight:500;}
-.edu-info.exp-pj > li p::before {content:'▸'; display:inline-block; margin-right:6px;}
+.edu-info.exp-pj > li p::before {content:'‣'; display:inline-block; margin-right:6px; font-size:1.5rem; line-height:1; transition: transform 0.3s ease; position:relative; top:-2px;}
 .edu-info.exp-pj > li p.open::before {transform:rotate(90deg);}
 .edu-info.exp-pj > li p.open { color: root.$pink; font-weight: 500; }
+.edu-info.exp-pj > li p .main-badge {
+  margin-left: 8px;
+  font-size: 11px;
+  font-weight: 500;
+  color: root.$ivory;
+  background: root.$pink;
+  padding: 2px 6px;
+  border-radius: 999px;
+  line-height: 1.2;
+}
 
 // github btn
 .edu-link {
@@ -96,6 +108,8 @@
 .edu-btn {
   text-decoration: none;
   color: root.$white;
+  display: inline-flex;
+  align-items: center;
 }
 
 // apple style
