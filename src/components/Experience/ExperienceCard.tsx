@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { ExperienceDataItem } from '../../types/experience';
+import GitHubIcon from '@mui/icons-material/GitHub';
 
 interface ExperienceCardProps {
   data: ExperienceDataItem;
@@ -102,6 +103,10 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ data }) => {
                   rel="noopener noreferrer"
                   className="edu-btn"
                 >
+                  <GitHubIcon 
+                    sx={{ fontSize: 16, margin: '0 6px 0 0', }} 
+                    aria-hidden="true" 
+                  />
                   {link.label}
                 </a>
               </button>
