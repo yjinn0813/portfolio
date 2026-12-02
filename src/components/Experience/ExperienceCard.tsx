@@ -54,35 +54,39 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ data }) => {
 
         {/* work 전용: 프로젝트 토글 */}
         {type === 'work' && projects && (
-          <ul className="edu-info exp-pj">
-            {projects.map((project, idx) => (
-              <li key={project.id}>
-                <p
-                  className={`project-title ${openIdx === idx ? 'open' : ''}`}
-                  onClick={() => handleToggle(idx)}
-                >
-                  {project.name}
-                </p>
+          <>
+            <p className="workinfo">ⓘ 프로젝트명을 클릭하면 상세 내용을 확인할 수 있습니다.</p>
+            <ul className="edu-info exp-pj">
+              {projects.map((project, idx) => (
+                <li key={project.id}>
+                  <p
+                    className={`project-title ${openIdx === idx ? 'open' : ''}`}
+                    onClick={() => handleToggle(idx)}
+                  >
+                    <span>{project.name}</span>
+                    {project.isMain && <span className="main-badge">메인</span>}
+                  </p>
 
-                {openIdx === idx && (
-                  <ul className="sub-list">
-                    <li>개발 기간: {project.period}</li>
-                    <li>
-                      <span>사용 기술:</span> {project.stack.join(', ')}
-                    </li>
-                    <li>
-                      상세 내용:
-                      <ul className="sub-list">
-                        {project.details.map((detail, i) => (
-                          <li key={i}>{detail}</li>
-                        ))}
-                      </ul>
-                    </li>
-                  </ul>
-                )}
-              </li>
-            ))}
-          </ul>
+                  {openIdx === idx && (
+                    <ul className="sub-list">
+                      <li>개발 기간: {project.period}</li>
+                      <li>
+                        <span>사용 기술:</span> {project.stack.join(', ')}
+                      </li>
+                      <li>
+                        상세 내용:
+                        <ul className="sub-list">
+                          {project.details.map((detail, i) => (
+                            <li key={i}>{detail}</li>
+                          ))}
+                        </ul>
+                      </li>
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </>
         )}
 
         {/* 링크 */}
