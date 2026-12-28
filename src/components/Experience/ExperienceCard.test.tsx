@@ -22,6 +22,7 @@ const mockData: ExperienceDataItem = {
     {
       id: 1,
       period: '2024.01 ~ 2024.03',
+      isMain: true,
       name: 'Portfolio',
       stack: ['React', 'TypeScript'],
       details: ['프로젝트 상세 내용'],
@@ -47,7 +48,10 @@ describe('ExperienceCard', () => {
       </MemoryRouter>
     );
 
-    const projectTitle = screen.getByText(/Portfolio/i);
+    // 프로젝트 제목 요소 선택
+    const projectTitle = screen
+      .getByText('Portfolio')
+      .closest('.project-title') as HTMLElement;
 
     // 열기
     fireEvent.click(projectTitle);
